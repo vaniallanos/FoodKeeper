@@ -32,10 +32,10 @@ Ce projet consiste à concevoir progressivement son infrastructure informatique,
 
 - [x] Présentation de l'entreprise et organisation des services
 - [x] Analyse des besoins et des contraintes
-- [ ] Conception de l'architecture réseau
+- [x] Conception de l'architecture réseau
 - [ ] Configuration et tests du réseau
-- [ ] Déploiement du serveur Linux
-- [ ] Configuration des services et des accès
+- [x] Déploiement du serveur Linux
+- [x] Configuration des services et des accès
 - [ ] Sécurisation et sauvegardes
 - [ ] Développement du site web
 - [ ] Tests et validation finale
